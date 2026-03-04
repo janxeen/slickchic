@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SlickChic - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SlickChic</h1>
+        <p class="highlight">Where Style Meets Chic</p>
+        <img src="a.jpg" alt="SlickChic Company Logo" width="200" height="200">
+    </header>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">SlickChic</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="services.html">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    
+    <main class="container my-5">
+
+  <div class="row g-4">
+
+    <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Company Overview</h5>
+          <p class="card-text">
+            SlickChic is a dynamic clothing brand founded in 2025,
+            specializing in trendy and sustainable fashion.
+          </p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#infoModal">
+            Learn More
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Vision & Mission</h5>
+          <p class="card-text">
+            To become a leading eco-friendly fashion brand that inspires global style.
+          </p>
+          <div class="alert alert-success mt-3">
+            Sustainable • Stylish • Affordable
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+    
+    <footer>
+        <p>&copy; 2026 SlickChic. All rights reserved.</p>
+        <p>Contact: info@slickchic.com | +63 919 615 1909</p>
+    </footer>
+
+    <div class="modal fade" id="infoModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">About SlickChic</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        We empower confidence and promote sustainable fashion for modern individuals.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
